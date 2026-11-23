@@ -1,0 +1,96 @@
+{
+  "title": "The Swapped Sauce Trophy",
+  "intro": "The golden ladle prize for Best Dish at the food truck rally has been replaced with a plastic fake, and the judges are demanding answers.",
+  "axes": [
+    {
+      "key": "wear",
+      "label": "Clothing"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Mira",
+      "emoji": "👩‍🍳",
+      "line": "I only touched the ladle to polish it. Twice.",
+      "wear": "red apron",
+      "carry": "tongs",
+      "spot": "taco truck"
+    },
+    {
+      "name": "Gus",
+      "emoji": "🧔",
+      "line": "Judges love a shiny prize. I just like shiny things.",
+      "wear": "blue cap",
+      "carry": "tongs",
+      "spot": "churro stand"
+    },
+    {
+      "name": "Tobi",
+      "emoji": "🧑‍🍳",
+      "line": "My truck smells like cheese all day. Ask anyone.",
+      "wear": "white chef hat",
+      "carry": "cooler",
+      "spot": "pizza truck"
+    },
+    {
+      "name": "Rosa",
+      "emoji": "👩",
+      "line": "I was in line for churros, very long line.",
+      "wear": "red apron",
+      "carry": "cooler",
+      "spot": "churro stand"
+    },
+    {
+      "name": "Nadia",
+      "emoji": "👱‍♀️",
+      "line": "I was on the stage, checking the microphone.",
+      "wear": "blue cap",
+      "carry": "clipboard",
+      "spot": "stage"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Ice cooler by the grill",
+      "axis": "carry",
+      "value": "cooler",
+      "not": true,
+      "text": "The cooler lid was closed tight and the ice inside was undisturbed. The culprit is not carrying a cooler."
+    },
+    {
+      "place": "Lost and found bin",
+      "axis": "wear",
+      "value": "blue cap",
+      "text": "A blue cap was left behind near the judges' table, its brim still damp. The culprit is wearing a blue cap."
+    },
+    {
+      "place": "Judges' prep counter",
+      "axis": "wear",
+      "value": "white chef hat",
+      "not": true,
+      "text": "A white chef hat was found on a hook, untouched all afternoon. The culprit is not wearing a white chef hat."
+    },
+    {
+      "place": "Behind the sauce tent",
+      "axis": "spot",
+      "value": "stage",
+      "not": true,
+      "text": "A witness recalls spotting the suspect near the back flaps, not up on the stage. The culprit was not last seen at the stage."
+    }
+  ],
+  "meta": {
+    "date": "2026-11-30",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

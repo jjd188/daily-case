@@ -1,0 +1,96 @@
+{
+  "title": "The Swapped Pie Plate",
+  "intro": "The diner's famous blue ribbon pie plate, won at the county fair, has been replaced with a cheap plastic copy during the lunch rush.",
+  "axes": [
+    {
+      "key": "hat",
+      "label": "Hair or hat"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "sip",
+      "label": "Drinking"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "👩",
+      "line": "I had a slice of pie and left. Nothing fancy.",
+      "hat": "straw sunhat",
+      "carry": "tote bag",
+      "sip": "milkshake"
+    },
+    {
+      "name": "Tobias",
+      "emoji": "🧑",
+      "line": "Blue ribbon? Never heard of it. Who wants fries?",
+      "hat": "red cap",
+      "carry": "camera bag",
+      "sip": "milkshake"
+    },
+    {
+      "name": "Rusty",
+      "emoji": "🧔",
+      "line": "I was fixing the jukebox all morning. Ask anyone.",
+      "hat": "red cap",
+      "carry": "toolbox",
+      "sip": "cola"
+    },
+    {
+      "name": "Lena",
+      "emoji": "👧",
+      "line": "I was in the back with the cook, sorting napkins.",
+      "hat": "straw sunhat",
+      "carry": "toolbox",
+      "sip": "iced tea"
+    },
+    {
+      "name": "Marge",
+      "emoji": "👵",
+      "line": "I only come in for the coffee, dear. And the gossip.",
+      "hat": "knit beanie",
+      "carry": "tote bag",
+      "sip": "iced tea"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Coat rack by the door",
+      "axis": "hat",
+      "value": "knit beanie",
+      "not": true,
+      "text": "A fuzzy wool knit beanie hangs here, dripping. It does not belong to the culprit, who was never seen wearing one this lunch rush."
+    },
+    {
+      "place": "Trash bin behind counter",
+      "axis": "sip",
+      "value": "cola",
+      "not": true,
+      "text": "An empty cola cup, straw still bent, was tossed here. The culprit is not the one who drank cola during the lunch rush."
+    },
+    {
+      "place": "Pie case counter",
+      "axis": "sip",
+      "value": "milkshake",
+      "text": "A tall, frosty milkshake glass was left sweating by the pie case. The culprit is the one who was drinking a milkshake during the swap."
+    },
+    {
+      "place": "Under booth four",
+      "axis": "carry",
+      "value": "tote bag",
+      "not": true,
+      "text": "A tote bag sits slumped under the table, still stuffed with napkins. The culprit is not the one who carried it in, since nothing was swapped into that bag."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-04",
+    "model": "claude-haiku-5-5",
+    "attempts": 3,
+    "par": 2
+  }
+}

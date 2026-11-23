@@ -1,0 +1,95 @@
+{
+  "title": "The Swapped Stellar Sprocket",
+  "intro": "The grand prize at the school science fair, a glittering robot-arm kit, has been replaced overnight with a cardboard fake.",
+  "axes": [
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "left",
+      "label": "Left behind"
+    },
+    {
+      "key": "arrived",
+      "label": "Arrived"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Lena",
+      "emoji": "👧🏻",
+      "line": "Judges love a shiny display. I just admire it.",
+      "accessory": "safety goggles",
+      "left": "a glue stick",
+      "arrived": "before eight"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩🏽‍🔬",
+      "line": "My volcano needed a last-minute fizz check, that's all.",
+      "accessory": "safety goggles",
+      "left": "a pipette",
+      "arrived": "before eight"
+    },
+    {
+      "name": "Juniper",
+      "emoji": "👩🏼‍🎓",
+      "line": "I was in the hallway practicing my speech, alone.",
+      "accessory": "bandana",
+      "left": "a roll of tape",
+      "arrived": "after nine"
+    },
+    {
+      "name": "Omar",
+      "emoji": "🧒🏽",
+      "line": "I was busy staring at my own project, honest.",
+      "accessory": "wristwatch",
+      "left": "a glue stick",
+      "arrived": "before eight"
+    },
+    {
+      "name": "Marcus",
+      "emoji": "🧑🏿‍🔬",
+      "line": "I only came in to fix my solar oven's wiring.",
+      "accessory": "wristwatch",
+      "left": "a pipette",
+      "arrived": "after nine"
+    }
+  ],
+  "culprit": 0,
+  "clues": [
+    {
+      "place": "Gym door sign-in sheet",
+      "axis": "arrived",
+      "value": "before eight",
+      "text": "The first pencil mark on the entry log is timed before eight, showing the culprit was already inside before the sun was fully up."
+    },
+    {
+      "place": "Door display stand",
+      "axis": "accessory",
+      "value": "wristwatch",
+      "not": true,
+      "text": "A wristwatch was left on the floor, but its strap is clean and its face is unscratched. The culprit is not the one who wore a wristwatch."
+    },
+    {
+      "place": "Lab bench, trophy case",
+      "axis": "accessory",
+      "value": "safety goggles",
+      "text": "A pair of safety goggles was found smudged with glue, so whoever wore them was handling the swap materials. Careful, if a bit showy."
+    },
+    {
+      "place": "Under cardboard table",
+      "axis": "left",
+      "value": "a pipette",
+      "not": true,
+      "text": "No pipette turned up anywhere near the prize, so the culprit did not leave one behind. Whoever swapped the kit left no glass trail."
+    }
+  ],
+  "meta": {
+    "date": "2026-11-27",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}

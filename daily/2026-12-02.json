@@ -1,0 +1,96 @@
+{
+  "title": "The Swapped Bunting Ribbon",
+  "intro": "The blue ribbon for the best-decorated porch has been replaced with a cheap look-alike during the block party's afternoon judging.",
+  "axes": [
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "footwear",
+      "label": "Footwear"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Marisol",
+      "emoji": "👩",
+      "line": "I judged the flower beds all afternoon, clipboard and everything!",
+      "accessory": "straw sunhat",
+      "footwear": "red sneakers",
+      "spot": "judging table"
+    },
+    {
+      "name": "Otis",
+      "emoji": "🧓",
+      "line": "Those ribbons are a fine old tradition. I'd never touch one.",
+      "accessory": "bow tie",
+      "footwear": "brown loafers",
+      "spot": "judging table"
+    },
+    {
+      "name": "Nadia",
+      "emoji": "👩‍🦰",
+      "line": "I was up on my ladder fixing my own bunting, bless it.",
+      "accessory": "tool belt",
+      "footwear": "green flip-flops",
+      "spot": "porch steps"
+    },
+    {
+      "name": "Gus",
+      "emoji": "🧔",
+      "line": "I was at the grill the whole time. Ask anyone, they'll say I smell like smoke.",
+      "accessory": "apron",
+      "footwear": "red sneakers",
+      "spot": "grill"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👧",
+      "line": "I went for a lemonade refill, that's all. Two cups, one for the kid.",
+      "accessory": "straw sunhat",
+      "footwear": "green flip-flops",
+      "spot": "lemonade stand"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Garden shed doorway",
+      "axis": "accessory",
+      "value": "tool belt",
+      "not": true,
+      "text": "A tool belt hung on a nail by the door, far too clean to belong to the swapper. The culprit is not the one with a tool belt."
+    },
+    {
+      "place": "Lemonade stand",
+      "axis": "spot",
+      "value": "lemonade stand",
+      "not": true,
+      "text": "The lemonade stand's cups were all accounted for at the time of the swap, and its volunteer never left the pitcher. The culprit was not seen at the lemonade stand."
+    },
+    {
+      "place": "Judging table",
+      "axis": "spot",
+      "value": "judging table",
+      "text": "Someone lingered by the judging table right when the ribbon vanished. The culprit was last seen at the judging table, clipboard in hand and very nervous."
+    },
+    {
+      "place": "Shade under the maple",
+      "axis": "accessory",
+      "value": "straw sunhat",
+      "not": true,
+      "text": "A straw sunhat was found on the grass here, which means its owner was not the one who swapped the ribbon. The culprit is not wearing a straw sunhat."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-02",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

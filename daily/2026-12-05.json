@@ -1,0 +1,96 @@
+{
+  "title": "The Soggy Regatta Switch",
+  "intro": "On the eve of the houseboat marina's Lantern Regatta, someone swapped every float marker and the whole fleet ended up tangled in the reeds.",
+  "axes": [
+    {
+      "key": "hat",
+      "label": "Hat"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "hands",
+      "label": "Hands"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Pim",
+      "emoji": "🧒",
+      "line": "I was on the dock all evening, counting ducks.",
+      "hat": "knit beanie",
+      "carry": "paper cup",
+      "hands": "green paint"
+    },
+    {
+      "name": "Mabel",
+      "emoji": "👵",
+      "line": "I was asleep by eight, dear. Ask my cat.",
+      "hat": "straw sunhat",
+      "carry": "tackle box",
+      "hands": "green paint"
+    },
+    {
+      "name": "Otis",
+      "emoji": "🧔",
+      "line": "Me? I just came for the snacks and the splashing.",
+      "hat": "straw sunhat",
+      "carry": "fishing net",
+      "hands": "clean hands"
+    },
+    {
+      "name": "Rafi",
+      "emoji": "🧑‍🦱",
+      "line": "I only fixed a few knots. Everything else was already wrong.",
+      "hat": "knit beanie",
+      "carry": "tackle box",
+      "hands": "grease stains"
+    },
+    {
+      "name": "Juno",
+      "emoji": "👩‍🦰",
+      "line": "Pranks are an art. I would never botch a regatta.",
+      "hat": "baseball cap",
+      "carry": "paper cup",
+      "hands": "grease stains"
+    }
+  ],
+  "culprit": 3,
+  "clues": [
+    {
+      "place": "Trash Bin, Slip 7",
+      "axis": "carry",
+      "value": "paper cup",
+      "not": true,
+      "text": "A paper cup with a lipstick smudge was found here, but its rim is perfectly clean. The culprit was not carrying a paper cup, so this cup is ruled out."
+    },
+    {
+      "place": "Dock Ladder, rung three",
+      "axis": "hat",
+      "value": "knit beanie",
+      "text": "A snagged knit beanie hangs from the ladder, its wool still damp from the lake. The culprit wore a knit beanie that evening."
+    },
+    {
+      "place": "Bait Bucket by Pier 2",
+      "axis": "hat",
+      "value": "straw sunhat",
+      "not": true,
+      "text": "A straw sunhat sits upside down in the bait bucket, bone dry and tidy. The culprit is not wearing a straw sunhat, so that hat is ruled out."
+    },
+    {
+      "place": "Lantern Crate, lid",
+      "axis": "hands",
+      "value": "green paint",
+      "not": true,
+      "text": "Green paint prints circle the crate lid, but they are all dry and cracked. The culprit did not have green paint on their hands, so those prints are ruled out."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-05",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

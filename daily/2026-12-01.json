@@ -1,0 +1,95 @@
+{
+  "title": "The Crumbly Cake Caper",
+  "intro": "Someone has leaked the secret ingredient of the village bake sale's prize-winning lemon cake, and the recipe card has vanished from the judges' table.",
+  "axes": [
+    {
+      "key": "wear",
+      "label": "Clothing"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Maud",
+      "emoji": "👵",
+      "line": "I only came for the scones, dear. Honestly.",
+      "wear": "floral apron",
+      "carry": "wicker basket",
+      "spot": "tea tent"
+    },
+    {
+      "name": "Gwen",
+      "emoji": "👩‍🦳",
+      "line": "Recipes are my business, and I never gossip.",
+      "wear": "checked shirt",
+      "carry": "wicker basket",
+      "spot": "tea tent"
+    },
+    {
+      "name": "Tobin",
+      "emoji": "🧒",
+      "line": "I just wanted a cupcake. That's all, I swear.",
+      "wear": "red cap",
+      "carry": "wicker basket",
+      "spot": "cupcake stand"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩🏽",
+      "line": "I was at the raffle, counting tickets all afternoon.",
+      "wear": "floral apron",
+      "carry": "clipboard",
+      "spot": "raffle table"
+    },
+    {
+      "name": "Rufus",
+      "emoji": "🧔",
+      "line": "Flour? On me? Never. I was judging the jam.",
+      "wear": "checked shirt",
+      "carry": "clipboard",
+      "spot": "jam stall"
+    }
+  ],
+  "culprit": 3,
+  "clues": [
+    {
+      "place": "Bakery back step",
+      "axis": "wear",
+      "value": "checked shirt",
+      "not": true,
+      "text": "A witness saw someone in a checked shirt pacing here at the time of the leak, so the culprit is not the one in the checked shirt."
+    },
+    {
+      "place": "Judges' table floor",
+      "axis": "wear",
+      "value": "floral apron",
+      "text": "Fine flour trails from the table to the door, and the prints match a floral apron worn by the culprit, who clearly brushed past the cake station."
+    },
+    {
+      "place": "Recipe card gap",
+      "axis": "carry",
+      "value": "clipboard",
+      "text": "A clipboard was left behind with its clip still open, the sort of thing the culprit would have been holding while copying the secret ingredient down."
+    },
+    {
+      "place": "Village green bench",
+      "axis": "carry",
+      "value": "wicker basket",
+      "not": true,
+      "text": "A wicker basket sat untouched here all afternoon, proving the culprit did not carry one, since the lid was never lifted."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-01",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "The Swapped Curtain Call Bell",
+  "intro": "Opening night at the community theater is ruined when the stage manager's brass bell vanishes just before the final act, and someone has left a squeaky rubber fish in its place.",
+  "axes": [
+    {
+      "key": "sound",
+      "label": "Sound"
+    },
+    {
+      "key": "drink",
+      "label": "Eating or drinking"
+    },
+    {
+      "key": "arrival",
+      "label": "Arrived at"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Ruben",
+      "emoji": "🧑‍🎭",
+      "line": "I was rehearsing my monologue in the wings. Alone.",
+      "sound": "whistling",
+      "drink": "sparkling lemonade",
+      "arrival": "during intermission"
+    },
+    {
+      "name": "Mabel",
+      "emoji": "👵",
+      "line": "I only came to see the costumes, dear.",
+      "sound": "humming loudly",
+      "drink": "sparkling lemonade",
+      "arrival": "before the lights"
+    },
+    {
+      "name": "Otto",
+      "emoji": "🧔",
+      "line": "Someone hid the bell? I just came for the snacks.",
+      "sound": "whistling",
+      "drink": "hot cocoa",
+      "arrival": "during intermission"
+    },
+    {
+      "name": "Juniper",
+      "emoji": "🧑‍🦱",
+      "line": "I was checking the ticket booth. Nobody saw me there.",
+      "sound": "humming loudly",
+      "drink": "sparkling lemonade",
+      "arrival": "during intermission"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩‍🎨",
+      "line": "Paint fumes gave me a headache, so I stayed backstage.",
+      "sound": "humming loudly",
+      "drink": "hot cocoa",
+      "arrival": "before the lights"
+    }
+  ],
+  "culprit": 3,
+  "clues": [
+    {
+      "place": "Lobby coat rack",
+      "axis": "arrival",
+      "value": "before the lights",
+      "not": true,
+      "text": "A scarf still hangs untouched beside the door, proof no one slipped in before the lights came up. The culprit did not arrive before the lights."
+    },
+    {
+      "place": "Box office ledger",
+      "axis": "arrival",
+      "value": "during intermission",
+      "text": "The ticket stub was stamped during intermission, when the crowd was milling about. The culprit arrived during intermission."
+    },
+    {
+      "place": "Dressing room hallway",
+      "axis": "sound",
+      "value": "humming loudly",
+      "text": "A faint trail of humming lingers by the props door. The culprit was humming loudly on the way past, a tune nobody could name."
+    },
+    {
+      "place": "Concession stand",
+      "axis": "drink",
+      "value": "hot cocoa",
+      "not": true,
+      "text": "The cocoa cups are all accounted for and still full. The culprit did not order hot cocoa, so that rules it out."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-03",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

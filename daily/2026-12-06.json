@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Cheese Wheel",
+  "intro": "A prize wheel of aged cheddar has vanished from the farmers market's judging table just before the big tasting.",
+  "axes": [
+    {
+      "key": "arrive",
+      "label": "When they arrived"
+    },
+    {
+      "key": "sound",
+      "label": "Sound"
+    },
+    {
+      "key": "dropped",
+      "label": "Dropped item"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Juniper",
+      "emoji": "🧑‍🎤",
+      "line": "I only came for the lemonade, I swear on my sunhat.",
+      "arrive": "at ten",
+      "sound": "tapping cane",
+      "dropped": "sticky lemonade cup"
+    },
+    {
+      "name": "Maeve",
+      "emoji": "👩‍🌾",
+      "line": "I came early to set up my honey stall, that's all!",
+      "arrive": "before dawn",
+      "sound": "squeaky wellies",
+      "dropped": "muddy footprints"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩‍🍳",
+      "line": "Judging starts at ten, and I never miss a tasting.",
+      "arrive": "at nine",
+      "sound": "squeaky wellies",
+      "dropped": "loose apron string"
+    },
+    {
+      "name": "Rafe",
+      "emoji": "🧑‍🌾",
+      "line": "Ask the goats. They saw everything, and they're not talking.",
+      "arrive": "at nine",
+      "sound": "jingling keys",
+      "dropped": "muddy footprints"
+    },
+    {
+      "name": "Otis",
+      "emoji": "🧔",
+      "line": "I was loading crates by the back gate all morning.",
+      "arrive": "before dawn",
+      "sound": "jingling keys",
+      "dropped": "crumbs of rye bread"
+    }
+  ],
+  "culprit": 4,
+  "clues": [
+    {
+      "place": "Under the crate bench",
+      "axis": "dropped",
+      "value": "loose apron string",
+      "not": true,
+      "text": "A loose apron string was found on the ground, but the culprit's apron was tied tight all morning. That loose string belongs to someone else."
+    },
+    {
+      "place": "Path by flower cart",
+      "axis": "sound",
+      "value": "tapping cane",
+      "not": true,
+      "text": "A tapping cane was heard along this path, but the culprit does not use one. Anyone thumping a cane here is cleared of the theft."
+    },
+    {
+      "place": "Stall 6, pickle jars",
+      "axis": "sound",
+      "value": "jingling keys",
+      "text": "Witnesses heard jingling keys bouncing against a belt just before the wheel vanished. Whoever wore that noisy ring of keys was close by."
+    },
+    {
+      "place": "Judging table sign-in",
+      "axis": "arrive",
+      "value": "at nine",
+      "not": true,
+      "text": "The culprit did not arrive at nine. Their name was never written in the book before the nine o'clock bell, so that hour is ruled out."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-06",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}

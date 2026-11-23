@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Pumpkin Prize",
+  "intro": "The county's giant prize pumpkin has vanished from its display stall just before the judging bell at the farmers market.",
+  "axes": [
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    },
+    {
+      "key": "hands",
+      "label": "Hands"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Otis",
+      "emoji": "🧔",
+      "line": "Pumpkins? I only grow the tall sunflowers, not the orange ones.",
+      "carry": "wheelbarrow",
+      "spot": "flower stall",
+      "hands": "soil-stained"
+    },
+    {
+      "name": "Lupe",
+      "emoji": "🧑‍🌾",
+      "line": "That pumpkin was a beauty. Shame it's gone, and I'm sure it wasn't me.",
+      "carry": "wicker basket",
+      "spot": "pumpkin patch",
+      "hands": "bare and clean"
+    },
+    {
+      "name": "Marta",
+      "emoji": "👩‍🌾",
+      "line": "I was busy with my honey jars all morning, thank you very much.",
+      "carry": "wicker basket",
+      "spot": "honey stall",
+      "hands": "sticky with honey"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩‍🦱",
+      "line": "I was at the cheese stand the whole time. Ask anyone who tasted my cheddar.",
+      "carry": "canvas tote",
+      "spot": "cheese stall",
+      "hands": "soil-stained"
+    },
+    {
+      "name": "Gus",
+      "emoji": "🧑‍🍳",
+      "line": "Hot cider, anyone? I haven't left my cauldron in an hour.",
+      "carry": "wheelbarrow",
+      "spot": "cider stand",
+      "hands": "sticky with honey"
+    }
+  ],
+  "culprit": 0,
+  "clues": [
+    {
+      "place": "Smudged clipboard",
+      "axis": "hands",
+      "value": "soil-stained",
+      "text": "A fingerprint in dirt is stamped on the clipboard, showing the culprit's hands were soil-stained from working the beds before they touched anything."
+    },
+    {
+      "place": "Muddy path by stall 12",
+      "axis": "carry",
+      "value": "canvas tote",
+      "not": true,
+      "text": "A trail of crumbs and a dropped seed packet lead off the path. Whoever walked here is not carrying a canvas tote; the tote-bag crowd was all accounted for at the gate."
+    },
+    {
+      "place": "Wet wipe in the bin",
+      "axis": "hands",
+      "value": "bare and clean",
+      "not": true,
+      "text": "A used wipe in the trash is still spotless, which means the culprit's hands were not bare and clean when they lifted the pumpkin off its stand."
+    },
+    {
+      "place": "Honey stall alibi card",
+      "axis": "spot",
+      "value": "honey stall",
+      "not": true,
+      "text": "The honey stall's vendor swears the culprit was not seen near their booth at all, so the honey stall can be struck from the list of places they were last spotted."
+    }
+  ],
+  "meta": {
+    "date": "2026-11-29",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}
