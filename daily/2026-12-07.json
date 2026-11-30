@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Watering Can",
+  "intro": "Someone has been sneaking into the community garden after dark, and the tomatoes are getting trampled and the tools are going missing.",
+  "axes": [
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "spot",
+      "label": "Left behind"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "👩‍🦱",
+      "line": "My compost bin is my pride. I'd never touch the beds.",
+      "carry": "compost bucket",
+      "accessory": "red bandana",
+      "spot": "muddy boot prints"
+    },
+    {
+      "name": "Lena",
+      "emoji": "🧑",
+      "line": "Night owls don't bother anyone. Mostly.",
+      "carry": "flashlight",
+      "accessory": "round glasses",
+      "spot": "torn seed packet"
+    },
+    {
+      "name": "Maya",
+      "emoji": "👩",
+      "line": "I only come by in the mornings. Ask the early birds.",
+      "carry": "trowel",
+      "accessory": "straw hat",
+      "spot": "muddy boot prints"
+    },
+    {
+      "name": "Ruben",
+      "emoji": "🧔",
+      "line": "I was fixing the fence, not sneaking anywhere.",
+      "carry": "watering can",
+      "accessory": "straw hat",
+      "spot": "bent garden fork"
+    },
+    {
+      "name": "Otto",
+      "emoji": "🧓",
+      "line": "Forty years of gardening and I still sleep soundly.",
+      "carry": "watering can",
+      "accessory": "red bandana",
+      "spot": "torn seed packet"
+    }
+  ],
+  "culprit": 3,
+  "clues": [
+    {
+      "place": "Compost heap",
+      "axis": "accessory",
+      "value": "round glasses",
+      "not": true,
+      "text": "A pair of round glasses rests on the compost, and their owner never had them on that night. The culprit did not wear round glasses."
+    },
+    {
+      "place": "Potting bench",
+      "axis": "carry",
+      "value": "flashlight",
+      "not": true,
+      "text": "A flashlight rests center stage on the bench, switched off. The night visitor did not carry a flashlight, so that gadget is cleared of the mischief."
+    },
+    {
+      "place": "Shed by the gate",
+      "axis": "carry",
+      "value": "trowel",
+      "not": true,
+      "text": "A trowel hangs on its hook, untouched and spotless. Whoever sneaked in after dark was not carrying a trowel, so it can't be ruled in for this mess."
+    },
+    {
+      "place": "Tomato row, muddy path",
+      "axis": "accessory",
+      "value": "straw hat",
+      "text": "A battered straw hat lies in the mud beside the trampled vines, its brim still dusted with soil. The culprit wore a straw hat."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-07",
+    "model": "claude-haiku-5-5",
+    "attempts": 3,
+    "par": 2
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "The Switched Silver Cup",
+  "intro": "At the busy train station, the silver prize cup for the Railway Model Contest has been swapped for a cheap fake while everyone was watching the departure board.",
+  "axes": [
+    {
+      "key": "footwear",
+      "label": "Footwear"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "arrived",
+      "label": "Arrived"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Rafi",
+      "emoji": "🧑",
+      "line": "My train was late, so I wandered about a bit.",
+      "footwear": "red sneakers",
+      "carry": "model box",
+      "arrived": "main entrance"
+    },
+    {
+      "name": "Priya",
+      "emoji": "🧕",
+      "line": "I only ever carry my umbrella, rain or shine.",
+      "footwear": "white trainers",
+      "carry": "umbrella",
+      "arrived": "car park shuttle"
+    },
+    {
+      "name": "Gloria",
+      "emoji": "👩",
+      "line": "I was at the ticket window the whole time.",
+      "footwear": "brown boots",
+      "carry": "tote bag",
+      "arrived": "main entrance"
+    },
+    {
+      "name": "Otis",
+      "emoji": "🧔",
+      "line": "Trains and trophies? Not my cup of tea.",
+      "footwear": "brown boots",
+      "carry": "umbrella",
+      "arrived": "platform one"
+    },
+    {
+      "name": "Maisie",
+      "emoji": "👧",
+      "line": "I only came for the timetable board, honest.",
+      "footwear": "red sneakers",
+      "carry": "tote bag",
+      "arrived": "platform one"
+    }
+  ],
+  "culprit": 0,
+  "clues": [
+    {
+      "place": "Lost and found desk",
+      "axis": "footwear",
+      "value": "brown boots",
+      "not": true,
+      "text": "The attendant swears the culprit did not leave a single brown boots print on the tiles, so those boots were never near the cup."
+    },
+    {
+      "place": "Coat check counter",
+      "axis": "carry",
+      "value": "umbrella",
+      "not": true,
+      "text": "A dripping umbrella was logged at the counter, but the culprit is not the owner of it, since it was checked in by someone else."
+    },
+    {
+      "place": "Ticket gate log",
+      "axis": "arrived",
+      "value": "main entrance",
+      "text": "The gate camera shows the culprit came through the main entrance, the same door everyone used before the departure board flickered."
+    },
+    {
+      "place": "Platform 3 bench",
+      "axis": "footwear",
+      "value": "red sneakers",
+      "text": "A muddy footprint of red sneakers was pressed into the wet bench cushion, the only shoe print left near the cup's spot."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-08",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

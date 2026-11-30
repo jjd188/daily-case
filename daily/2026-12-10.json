@@ -1,0 +1,96 @@
+{
+  "title": "The Windmill Hole Secret",
+  "intro": "The course's secret scorecard for the new windmill hole has leaked, and someone on the grounds crew let the ink run.",
+  "axes": [
+    {
+      "key": "spot",
+      "label": "Last seen"
+    },
+    {
+      "key": "hat",
+      "label": "Headwear"
+    },
+    {
+      "key": "hands",
+      "label": "Hands"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "👩",
+      "line": "Snack bar, twice. The nachos were tragic.",
+      "spot": "snack bar",
+      "hat": "sun hat",
+      "hands": "ink-stained"
+    },
+    {
+      "name": "Lena",
+      "emoji": "🧒",
+      "line": "Ask me about my hole-in-one. Please.",
+      "spot": "pond",
+      "hat": "beanie",
+      "hands": "bare"
+    },
+    {
+      "name": "Gus",
+      "emoji": "🧔",
+      "line": "I was fixing a loose flag on hole nine.",
+      "spot": "windmill",
+      "hat": "baseball cap",
+      "hands": "ink-stained"
+    },
+    {
+      "name": "Tobias",
+      "emoji": "🧑",
+      "line": "I was checking the windmill blades. All safe.",
+      "spot": "windmill",
+      "hat": "baseball cap",
+      "hands": "green gloves"
+    },
+    {
+      "name": "Mabel",
+      "emoji": "👵",
+      "line": "I only came to see the ducks. Lovely ducks.",
+      "spot": "pond",
+      "hat": "sun hat",
+      "hands": "green gloves"
+    }
+  ],
+  "culprit": 2,
+  "clues": [
+    {
+      "place": "Scorecard clipboard",
+      "axis": "hands",
+      "value": "green gloves",
+      "not": true,
+      "text": "Smudged ink on the clipboard shows bare fingerprints, with no trace of green glove fabric. The culprit is not wearing green gloves."
+    },
+    {
+      "place": "Lost-and-found bin",
+      "axis": "hat",
+      "value": "beanie",
+      "not": true,
+      "text": "A knitted beanie was found tucked in the bin, still marked with the crew's name. The culprit is not wearing a beanie."
+    },
+    {
+      "place": "Equipment shed hook",
+      "axis": "hat",
+      "value": "baseball cap",
+      "text": "A baseball cap was left hanging by the shed door, its brim still damp from the morning dew. The culprit wears a baseball cap."
+    },
+    {
+      "place": "Pond bench, north side",
+      "axis": "spot",
+      "value": "pond",
+      "not": true,
+      "text": "Witnesses swear the culprit was not at the pond at the time of the leak. Whoever was there that morning, it wasn't them."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-10",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

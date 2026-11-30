@@ -1,0 +1,95 @@
+{
+  "title": "The Dabbed Bingo Card",
+  "intro": "Mid-game at the Willowbrook Retirement Home bingo night, someone swapped the caller's ink dabber for a squirt of glitter glue, and the prize cards are now sparkling disaster.",
+  "axes": [
+    {
+      "key": "hands",
+      "label": "Hands"
+    },
+    {
+      "key": "wear",
+      "label": "Clothing"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Mabel",
+      "emoji": "👵",
+      "line": "I've been winning at this game since before you were born, dear.",
+      "hands": "glitter stains",
+      "wear": "lilac cardigan",
+      "carry": "knitting bag"
+    },
+    {
+      "name": "Harold",
+      "emoji": "👴",
+      "line": "My hands? Steady as a clock, thank you very much.",
+      "hands": "clean gloves",
+      "wear": "lilac cardigan",
+      "carry": "walking cane"
+    },
+    {
+      "name": "Walter",
+      "emoji": "🧓",
+      "line": "Bingo caller? I was too busy hearing the numbers in my head.",
+      "hands": "clean gloves",
+      "wear": "red tracksuit",
+      "carry": "walking cane"
+    },
+    {
+      "name": "Dolores",
+      "emoji": "👩‍🦳",
+      "line": "I only came for the lemon squares, I promise.",
+      "hands": "glitter stains",
+      "wear": "red tracksuit",
+      "carry": "knitting bag"
+    },
+    {
+      "name": "Ruth",
+      "emoji": "👩",
+      "line": "Don't look at me, I was napping in the sunroom.",
+      "hands": "ink smudges",
+      "wear": "yellow sun hat",
+      "carry": "handbag"
+    }
+  ],
+  "culprit": 3,
+  "clues": [
+    {
+      "place": "Caller's table, ink pad",
+      "axis": "hands",
+      "value": "clean gloves",
+      "not": true,
+      "text": "The glitter glue was not left by someone with clean gloves; a glitter-free fingerprint on the dabber rules out that hand type entirely."
+    },
+    {
+      "place": "Dropped sequin on carpet",
+      "axis": "wear",
+      "value": "red tracksuit",
+      "text": "A bright red tracksuit thread was snagged on the chair leg beside the caller's table, pointing to a red tracksuit."
+    },
+    {
+      "place": "Prize card basket",
+      "axis": "hands",
+      "value": "ink smudges",
+      "not": true,
+      "text": "Whoever swapped the dabber did not have ink smudges on their fingers, since the only smudges on the cards belong to other players."
+    },
+    {
+      "place": "Rolled-up yarn trail",
+      "axis": "carry",
+      "value": "knitting bag",
+      "text": "A loose strand of yarn led from the caller's table, dropping off where a knitting bag was set down in a hurry."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-09",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}

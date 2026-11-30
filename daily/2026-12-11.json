@@ -1,0 +1,95 @@
+{
+  "title": "The Counterfeit Carrot Cup",
+  "intro": "The grand prize at the farmers market, a gleaming gold-plated carrot trophy, has been swapped for a plastic copy while the judges weren't looking.",
+  "axes": [
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    },
+    {
+      "key": "hands",
+      "label": "Hands"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Rufus",
+      "emoji": "🧔",
+      "line": "Bees are my business. Pollen is my alibi.",
+      "carry": "wicker basket",
+      "spot": "judges' tent",
+      "hands": "gloves"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩‍🍳",
+      "line": "The judges asked me to fetch the cups. Wrong cups, apparently.",
+      "carry": "cool box",
+      "spot": "judges' tent",
+      "hands": "sticky with honey"
+    },
+    {
+      "name": "Mabel",
+      "emoji": "👩‍🌾",
+      "line": "I was at the honey stall all morning, sticky fingers and all!",
+      "carry": "wicker basket",
+      "spot": "honey stall",
+      "hands": "sticky with honey"
+    },
+    {
+      "name": "Otis",
+      "emoji": "🧑‍🌾",
+      "line": "I only came to buy a single turnip. Honest turnip.",
+      "carry": "tote bag",
+      "spot": "vegetable row",
+      "hands": "soil under nails"
+    },
+    {
+      "name": "Tilly",
+      "emoji": "👧",
+      "line": "I was face-painting by the fountain. Ask anyone with a rabbit on their cheek.",
+      "carry": "tote bag",
+      "spot": "fountain",
+      "hands": "paint-smudged"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Honey stall napkin box",
+      "axis": "hands",
+      "value": "sticky with honey",
+      "text": "Sticky golden fingerprints were smeared across the napkin dispenser, showing the thief's hands were sticky with honey."
+    },
+    {
+      "place": "Judges' tent",
+      "axis": "spot",
+      "value": "judges' tent",
+      "text": "A visitor was last seen lingering inside the judges' tent, right beside the empty pedestal where the Carrot Cup had been resting."
+    },
+    {
+      "place": "Judges' entrance",
+      "axis": "carry",
+      "value": "tote bag",
+      "not": true,
+      "text": "A woven tote bag was found abandoned here, so the one who swapped the trophy is not the one carrying a tote bag. Whoever it was carried something else out."
+    },
+    {
+      "place": "Potting bench",
+      "axis": "hands",
+      "value": "soil under nails",
+      "not": true,
+      "text": "The potting bench was spotless, with no clumps of dirt or soil on it. The culprit is not someone whose hands came away with soil under their nails."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-11",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}
