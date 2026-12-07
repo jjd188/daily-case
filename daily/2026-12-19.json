@@ -1,0 +1,96 @@
+{
+  "title": "The Counterfeit Curtain Prize",
+  "intro": "Ten minutes before the talent show, the gold trophy on the stage table has been swapped for a cheap plastic fake.",
+  "axes": [
+    {
+      "key": "hat",
+      "label": "Hat"
+    },
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "sound",
+      "label": "Sound"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Theo",
+      "emoji": "🧒",
+      "line": "I was at the snack table. Pretzels, not prizes.",
+      "hat": "baseball cap",
+      "accessory": "guitar strap",
+      "sound": "whistling"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👧",
+      "line": "I only came backstage to fix my dance shoes, honest.",
+      "hat": "beanie",
+      "accessory": "silver ring",
+      "sound": "humming"
+    },
+    {
+      "name": "Rory",
+      "emoji": "🧑‍🎓",
+      "line": "Trophies are not my thing. Magic tricks are.",
+      "hat": "top hat",
+      "accessory": "silver ring",
+      "sound": "whistling"
+    },
+    {
+      "name": "Maya",
+      "emoji": "👩‍🎤",
+      "line": "I was tuning my guitar the whole time. Ask anyone who heard it.",
+      "hat": "beanie",
+      "accessory": "guitar strap",
+      "sound": "humming"
+    },
+    {
+      "name": "Lena",
+      "emoji": "🧑‍🎤",
+      "line": "Gold looks better on me, but I'd never steal it.",
+      "hat": "top hat",
+      "accessory": "clip-on bow",
+      "sound": "tapping feet"
+    }
+  ],
+  "culprit": 2,
+  "clues": [
+    {
+      "place": "Coat rack by stage door",
+      "axis": "hat",
+      "value": "top hat",
+      "text": "A top hat was left hanging here, its brim still dusted with the same glitter as the fake trophy's base. The owner of a top hat was seen in the wings."
+    },
+    {
+      "place": "Sound booth, row B",
+      "axis": "sound",
+      "value": "humming",
+      "not": true,
+      "text": "A volunteer swears the person in this booth was humming the whole time, a steady tune that never paused. Anyone who was humming could not have been the one who crept by."
+    },
+    {
+      "place": "Dressing room hallway",
+      "axis": "sound",
+      "value": "tapping feet",
+      "not": true,
+      "text": "The dusty floor shows only quiet footprints, with no tapping feet pattern. Someone tapping their feet would have left a different mark, so tapping feet is ruled out."
+    },
+    {
+      "place": "Under the piano bench",
+      "axis": "hat",
+      "value": "beanie",
+      "not": true,
+      "text": "A beanie of the kind the crew wears was found tucked under the bench, with no trace of glitter. Whoever wore a beanie was clearly not the one who made the swap."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-19",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}

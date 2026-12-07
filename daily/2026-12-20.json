@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Sea Turtle Plush",
+  "intro": "The gift shop's best-selling sea turtle plush has gone missing from its display, just before the grand opening of the new reef exhibit.",
+  "axes": [
+    {
+      "key": "wear",
+      "label": "Clothing"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Gus",
+      "emoji": "🧑",
+      "line": "Ask the cashier, she saw everything.",
+      "wear": "yellow sun hat",
+      "carry": "tote bag",
+      "spot": "gift shop counter"
+    },
+    {
+      "name": "Tobias",
+      "emoji": "🧔",
+      "line": "I've been counting clownfish all morning.",
+      "wear": "green cardigan",
+      "carry": "camera",
+      "spot": "jellyfish tank"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👧",
+      "line": "The gift shop is my favorite place in the world.",
+      "wear": "blue rain jacket",
+      "carry": "camera",
+      "spot": "gift shop counter"
+    },
+    {
+      "name": "Lena",
+      "emoji": "👩‍🦰",
+      "line": "Me? I was busy with the penguin feeding.",
+      "wear": "yellow sun hat",
+      "carry": "stroller",
+      "spot": "penguin cove"
+    },
+    {
+      "name": "Marisol",
+      "emoji": "👩",
+      "line": "I only came in to buy a postcard, honest!",
+      "wear": "blue rain jacket",
+      "carry": "tote bag",
+      "spot": "jellyfish tank"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Penguin cove railing",
+      "axis": "spot",
+      "value": "penguin cove",
+      "not": true,
+      "text": "Penguin cove keeper's log shows the plush never came near the railing, so the culprit was not last seen at penguin cove."
+    },
+    {
+      "place": "Gift shop counter",
+      "axis": "carry",
+      "value": "tote bag",
+      "not": true,
+      "text": "A tote bag was checked at the register and found empty of plush, so the culprit is not the one carrying a tote bag."
+    },
+    {
+      "place": "Jellyfish tank",
+      "axis": "spot",
+      "value": "jellyfish tank",
+      "text": "A staffer remembers the plush last being spotted near the jellyfish tank, so the culprit was last seen there."
+    },
+    {
+      "place": "Stroller parking",
+      "axis": "carry",
+      "value": "stroller",
+      "not": true,
+      "text": "Nothing was hidden under the stroller blanket, so the culprit is not the one who was pushing a stroller."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-20",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

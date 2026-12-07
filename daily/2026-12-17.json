@@ -1,0 +1,95 @@
+{
+  "title": "The Vanished Volt Meter",
+  "intro": "The science fair's prize-winning circuit kit has disappeared from the locked display table just before the judges arrive.",
+  "axes": [
+    {
+      "key": "hands",
+      "label": "Hands"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "👩‍🔬",
+      "line": "My volcano needed a last-minute fix. Ask anyone.",
+      "hands": "ink-stained fingers",
+      "carry": "clipboard",
+      "spot": "gym"
+    },
+    {
+      "name": "Lena",
+      "emoji": "👧",
+      "line": "I only went near the table to admire the kit. Honest.",
+      "hands": "glitter on fingers",
+      "carry": "clipboard",
+      "spot": "hallway"
+    },
+    {
+      "name": "Marco",
+      "emoji": "🧑‍🔧",
+      "line": "I was fixing my robot arm in the hallway, all afternoon.",
+      "hands": "oily fingers",
+      "carry": "toolbox",
+      "spot": "hallway"
+    },
+    {
+      "name": "Omar",
+      "emoji": "🧒",
+      "line": "I was in the gym practicing my juggling speech.",
+      "hands": "gloves",
+      "carry": "toolbox",
+      "spot": "gym"
+    },
+    {
+      "name": "Rosa",
+      "emoji": "👩",
+      "line": "The judges were looking for me, not the kit. Maybe.",
+      "hands": "oily fingers",
+      "carry": "backpack",
+      "spot": "cafeteria"
+    }
+  ],
+  "culprit": 2,
+  "clues": [
+    {
+      "place": "Cafeteria trash bin",
+      "axis": "spot",
+      "value": "cafeteria",
+      "not": true,
+      "text": "A timestamped lunch receipt in this bin proves a suspect was at the cafeteria at 2:10. The culprit was not last seen in the cafeteria."
+    },
+    {
+      "place": "Floor under the table",
+      "axis": "carry",
+      "value": "toolbox",
+      "text": "A dropped screwdriver rolled under the table, so the thief was carrying a toolbox. Only someone with a toolbox could have brought that tool along."
+    },
+    {
+      "place": "Display table rim",
+      "axis": "hands",
+      "value": "glitter on fingers",
+      "not": true,
+      "text": "Smudged fingerprints on the table edge are clean, with no glitter anywhere. Whoever took the kit did not have glitter on their fingers."
+    },
+    {
+      "place": "Hallway bulletin board",
+      "axis": "spot",
+      "value": "hallway",
+      "text": "A sticky note pinned here reads 'Seen near the hallway at 2:10.' The culprit was last spotted in the hallway, not anywhere else."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-17",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

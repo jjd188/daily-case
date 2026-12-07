@@ -1,0 +1,96 @@
+{
+  "title": "The Lodge Recipe Leak",
+  "intro": "The lodge chef's secret fondue recipe has turned up in a rival resort's menu, and everyone at the ski lodge had a chance to peek.",
+  "axes": [
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "clothing",
+      "label": "Clothing"
+    },
+    {
+      "key": "smell",
+      "label": "Smell"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Otto",
+      "emoji": "🧑‍🦳",
+      "line": "I spent the whole morning by the fireplace. Warm feet.",
+      "accessory": "thermos flask",
+      "clothing": "green knit sweater",
+      "smell": "wet wool"
+    },
+    {
+      "name": "Mirela",
+      "emoji": "👩",
+      "line": "Who, me? I was in the sauna, dear.",
+      "accessory": "goggles",
+      "clothing": "blue snowsuit",
+      "smell": "pine resin"
+    },
+    {
+      "name": "Yuki",
+      "emoji": "👩‍🦱",
+      "line": "Recipes are for sharing, aren't they? Mostly.",
+      "accessory": "wool mitten",
+      "clothing": "blue snowsuit",
+      "smell": "cinnamon"
+    },
+    {
+      "name": "Bjorn",
+      "emoji": "🧔",
+      "line": "I was out on the slopes all morning, ask anyone.",
+      "accessory": "goggles",
+      "clothing": "red parka",
+      "smell": "pine resin"
+    },
+    {
+      "name": "Greta",
+      "emoji": "🧑‍🍳",
+      "line": "I only touch the cheese. The cheese is innocent.",
+      "accessory": "wool mitten",
+      "clothing": "red parka",
+      "smell": "cinnamon"
+    }
+  ],
+  "culprit": 4,
+  "clues": [
+    {
+      "place": "Boot Room Bench",
+      "axis": "smell",
+      "value": "pine resin",
+      "not": true,
+      "text": "Someone left a sticky smear of pine resin on the bench, but that scent belonged to a different guest. The culprit does not smell of pine resin."
+    },
+    {
+      "place": "Fireplace Mantel",
+      "axis": "clothing",
+      "value": "green knit sweater",
+      "not": true,
+      "text": "A green knit sweater snagged on the mantel gives the game away. The culprit is definitely not the green knit sweater wearer."
+    },
+    {
+      "place": "Kitchen Doorway",
+      "axis": "smell",
+      "value": "cinnamon",
+      "text": "A trail of cinnamon hung in the air outside the kitchen, sweet and unmistakable. The culprit smelled of cinnamon."
+    },
+    {
+      "place": "Ski Rental Counter",
+      "axis": "clothing",
+      "value": "blue snowsuit",
+      "not": true,
+      "text": "A witness saw the thief in a blue snowsuit, but that suit was a giveaway for someone else. The culprit is not wearing blue snowsuit."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-12",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}

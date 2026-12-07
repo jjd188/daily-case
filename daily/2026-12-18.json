@@ -1,0 +1,96 @@
+{
+  "title": "The Mislabeled Kitten Crate",
+  "intro": "Someone swapped all the name tags at the pet adoption fair, and now nobody knows which puppy is which.",
+  "axes": [
+    {
+      "key": "hands",
+      "label": "Hands"
+    },
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "carrying",
+      "label": "Carrying"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Lena",
+      "emoji": "👱",
+      "line": "I just came to browse. Ask anyone.",
+      "hands": "ink-smudged gloves",
+      "accessory": "green scarf",
+      "carrying": "box of treats"
+    },
+    {
+      "name": "Theo",
+      "emoji": "🧒",
+      "line": "Gloves? I never wear those at a fair.",
+      "hands": "bare hands",
+      "accessory": "red bandana",
+      "carrying": "tote bag"
+    },
+    {
+      "name": "Owen",
+      "emoji": "🧑",
+      "line": "Kittens are my favorite. I'd never mess with them.",
+      "hands": "bare hands",
+      "accessory": "silver watch",
+      "carrying": "box of treats"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩",
+      "line": "I was busy with the adoption forms all morning.",
+      "hands": "paint stains",
+      "accessory": "silver watch",
+      "carrying": "clipboard"
+    },
+    {
+      "name": "Maya",
+      "emoji": "👧",
+      "line": "I only touched the puppy pens, I swear.",
+      "hands": "paint stains",
+      "accessory": "red bandana",
+      "carrying": "clipboard"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Volunteer sign-in table",
+      "axis": "hands",
+      "value": "ink-smudged gloves",
+      "not": true,
+      "text": "Ink-smudged gloves were spotted on the sign-in sheet, so their owner's hands were not in the tag switch. Ruled out, no ink on the crate tags."
+    },
+    {
+      "place": "Adoption desk drawer",
+      "axis": "accessory",
+      "value": "silver watch",
+      "not": true,
+      "text": "A silver watch was found in the drawer, still ticking. Its owner has a clean alibi, so the culprit is not the silver watch wearer."
+    },
+    {
+      "place": "Puppy pen gate latch",
+      "axis": "accessory",
+      "value": "red bandana",
+      "text": "A red bandana snagged on the latch, so the culprit wore a red bandana while sneaking near the crates."
+    },
+    {
+      "place": "Coat rack by the door",
+      "axis": "carrying",
+      "value": "clipboard",
+      "not": true,
+      "text": "A clipboard was left hanging here all morning, untouched. Whoever carried it was busy elsewhere, so the culprit is not the clipboard carrier."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-18",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

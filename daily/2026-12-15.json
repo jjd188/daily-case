@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Disco Ball Key",
+  "intro": "The rink's beloved glitter-stick trophy has vanished from the snack bar shelf just before the couples skate.",
+  "axes": [
+    {
+      "key": "footwear",
+      "label": "Footwear"
+    },
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Otis",
+      "emoji": "🧒",
+      "line": "Who cares about trophies? I'm here for the slide!",
+      "footwear": "black inline skates",
+      "accessory": "wrist guards",
+      "spot": "snack bar"
+    },
+    {
+      "name": "Rosie",
+      "emoji": "👧",
+      "line": "I only came for the hot chocolate, I swear!",
+      "footwear": "pink quad skates",
+      "accessory": "sparkly headband",
+      "spot": "snack bar"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩",
+      "line": "Ask the DJ, I was right beside him the whole time.",
+      "footwear": "pink quad skates",
+      "accessory": "wrist guards",
+      "spot": "dj booth"
+    },
+    {
+      "name": "Lena",
+      "emoji": "🧑‍🦰",
+      "line": "I skated laps the entire time. Ask anyone on the rail.",
+      "footwear": "rainbow laces skates",
+      "accessory": "sparkly headband",
+      "spot": "rail"
+    },
+    {
+      "name": "Marco",
+      "emoji": "🧑",
+      "line": "I was busy fixing a wobbly wheel all afternoon.",
+      "footwear": "black inline skates",
+      "accessory": "sparkly headband",
+      "spot": "repair corner"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Rink floor, north curve",
+      "axis": "footwear",
+      "value": "black inline skates",
+      "not": true,
+      "text": "Fresh wheel prints show the thief did not wear black inline skates; those were clocked at the far wall, nowhere near the trophy."
+    },
+    {
+      "place": "DJ booth logbook",
+      "axis": "spot",
+      "value": "dj booth",
+      "not": true,
+      "text": "The DJ swears they never left the booth during the crime window, so they were not the one last seen there."
+    },
+    {
+      "place": "Skate rental counter",
+      "axis": "footwear",
+      "value": "pink quad skates",
+      "text": "Scuff marks and a glitter trail lead off in pink quad skates, the only pair of that style seen near the snack bar."
+    },
+    {
+      "place": "Railing sign-in sheet",
+      "axis": "spot",
+      "value": "rail",
+      "not": true,
+      "text": "The rail attendant's sheet proves no one lingered at the rail that evening, ruling it out as the last place seen."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-15",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

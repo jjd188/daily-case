@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Overdue Stamp",
+  "intro": "During the library's big reading challenge, someone glued googly eyes onto every book in the reference section, and the librarian is not amused.",
+  "axes": [
+    {
+      "key": "travel",
+      "label": "Arrived by"
+    },
+    {
+      "key": "drink",
+      "label": "Holding"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Gus",
+      "emoji": "🧑‍🦳",
+      "line": "I've been napping in the armchairs since opening time.",
+      "travel": "walked",
+      "drink": "paper coffee cup",
+      "spot": "children's section"
+    },
+    {
+      "name": "Tomas",
+      "emoji": "🧔",
+      "line": "Googly eyes? Never heard of them. Could be anyone.",
+      "travel": "bicycle",
+      "drink": "thermos of tea",
+      "spot": "reference desk"
+    },
+    {
+      "name": "Maya",
+      "emoji": "👧",
+      "line": "I only came for the story hour, I swear on my library card!",
+      "travel": "bicycle",
+      "drink": "orange juice",
+      "spot": "children's section"
+    },
+    {
+      "name": "Iris",
+      "emoji": "👩‍🦰",
+      "line": "I came in late, after the rain stopped, I promise.",
+      "travel": "walked",
+      "drink": "thermos of tea",
+      "spot": "photocopier room"
+    },
+    {
+      "name": "Rafi",
+      "emoji": "🧑",
+      "line": "I was reading the atlas by the window the whole morning.",
+      "travel": "bus",
+      "drink": "orange juice",
+      "spot": "reference desk"
+    }
+  ],
+  "culprit": 4,
+  "clues": [
+    {
+      "place": "Bike rack outside",
+      "axis": "travel",
+      "value": "bicycle",
+      "not": true,
+      "text": "Fresh bicycle tire tracks were found by the entrance, but a bike was not the way the culprit arrived. Please look elsewhere for the mode of travel."
+    },
+    {
+      "place": "Children's section",
+      "axis": "spot",
+      "value": "children's section",
+      "not": true,
+      "text": "A witness saw someone in the children's section, but a storybook had already been dropped there. The culprit is not the one who left that trail behind."
+    },
+    {
+      "place": "Photocopier room",
+      "axis": "spot",
+      "value": "photocopier room",
+      "not": true,
+      "text": "The photocopier printed a page of eyeball stickers at 3:14 pm, logged by a tired staff member. The culprit was not in the photocopier room at that time."
+    },
+    {
+      "place": "Reference desk",
+      "axis": "spot",
+      "value": "reference desk",
+      "text": "The culprit was last seen at the reference desk, right where the googly eyes were stored. A sticky smudge of glue was spotted on the desk's edge."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-14",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}

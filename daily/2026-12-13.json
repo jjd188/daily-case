@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Golden Ladle",
+  "intro": "The rally's prize-winning golden ladle has disappeared from the Dumpling Den truck just before the judges arrive.",
+  "axes": [
+    {
+      "key": "sip",
+      "label": "Drinking"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "arrive",
+      "label": "Arrived"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Rufus",
+      "emoji": "🧔",
+      "line": "My feet hurt from standing all morning, that's all I know.",
+      "sip": "iced tea",
+      "carry": "tote bag",
+      "arrive": "late"
+    },
+    {
+      "name": "Nadia",
+      "emoji": "👧",
+      "line": "I just wanted a closer look at the golden ladle, honest.",
+      "sip": "sparkling water",
+      "carry": "camera",
+      "arrive": "late"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩‍🍳",
+      "line": "I was busy plating dumplings the whole time, ask anyone.",
+      "sip": "lemonade",
+      "carry": "cooler box",
+      "arrive": "early"
+    },
+    {
+      "name": "Mabel",
+      "emoji": "👵",
+      "line": "I only came for the lemonade, dear. Nothing else.",
+      "sip": "lemonade",
+      "carry": "tote bag",
+      "arrive": "early"
+    },
+    {
+      "name": "Tobias",
+      "emoji": "🧑",
+      "line": "Got here at noon sharp, and I don't mind saying so.",
+      "sip": "iced tea",
+      "carry": "camera",
+      "arrive": "early"
+    }
+  ],
+  "culprit": 4,
+  "clues": [
+    {
+      "place": "Sign-in clipboard",
+      "axis": "arrive",
+      "value": "late",
+      "not": true,
+      "text": "The rally sign-in sheet shows the suspect was not late at all, having checked in before the judges' schedule began. No tardiness here."
+    },
+    {
+      "place": "Stall counter napkins",
+      "axis": "sip",
+      "value": "lemonade",
+      "not": true,
+      "text": "Sticky lemonade fingerprints mark the napkins, but the lemonade drinker's hands were never near the ladle. They are ruled out."
+    },
+    {
+      "place": "Dumpling Den cooler",
+      "axis": "sip",
+      "value": "iced tea",
+      "text": "A sweating cup of iced tea was left beside the cooler, its ice still clinking. Whoever drank it was thirsty from a hurry."
+    },
+    {
+      "place": "Dropped bag strap",
+      "axis": "carry",
+      "value": "tote bag",
+      "not": true,
+      "text": "A loose strap from a tote bag hangs by the truck steps, but the tote bag was never used to carry the ladle. Its owner is in the clear."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-13",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}
