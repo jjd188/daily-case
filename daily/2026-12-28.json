@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Basket Flag",
+  "intro": "Just before the big lift-off, the festival's beloved patchwork flag has vanished from the launch field, and five balloonists are all looking a little too innocent.",
+  "axes": [
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    },
+    {
+      "key": "hat",
+      "label": "Hat"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "👩🏽",
+      "line": "Ask the baker, I was buying pastries the whole time.",
+      "carry": "paper bag",
+      "spot": "bakery stall",
+      "hat": "knit beanie"
+    },
+    {
+      "name": "Nell",
+      "emoji": "🧑🏾",
+      "line": "Flags? I only ever notice the balloons, honestly.",
+      "carry": "camera",
+      "spot": "hot-air tent",
+      "hat": "cap"
+    },
+    {
+      "name": "Marisol",
+      "emoji": "👩‍🦰",
+      "line": "I only came to check my burner valves, I swear.",
+      "carry": "tool bag",
+      "spot": "launch field",
+      "hat": "wide straw hat"
+    },
+    {
+      "name": "Gus",
+      "emoji": "🧑🏻‍🦳",
+      "line": "I was up in the gondola checking the altitude gauge.",
+      "carry": "tool bag",
+      "spot": "gondola",
+      "hat": "knit beanie"
+    },
+    {
+      "name": "Otto",
+      "emoji": "🧔",
+      "line": "The breeze was lovely, I was just enjoying it.",
+      "carry": "thermos",
+      "spot": "hot-air tent",
+      "hat": "wide straw hat"
+    }
+  ],
+  "culprit": 4,
+  "clues": [
+    {
+      "place": "Gondola rope hook",
+      "axis": "spot",
+      "value": "gondola",
+      "not": true,
+      "text": "Fresh ink smudges on the gondola's rope hook show the flag was not last seen anywhere near the gondola, so its rope-hook trail points elsewhere."
+    },
+    {
+      "place": "Hedge by the lane",
+      "axis": "hat",
+      "value": "wide straw hat",
+      "text": "A wide straw hat snagged on the hedge branch by the lane, its brim still bent from a hurried dash through the field."
+    },
+    {
+      "place": "Field tool crate",
+      "axis": "carry",
+      "value": "tool bag",
+      "not": true,
+      "text": "A tool bag was found untouched by the flag's hiding spot. Whoever it belongs to had no need to carry it near the flag, so they are not the one who took it."
+    },
+    {
+      "place": "Bench by the snack tent",
+      "axis": "hat",
+      "value": "knit beanie",
+      "not": true,
+      "text": "A knit beanie was spotted hanging on the snack tent bench, dropped there in the morning rush, so its wearer was not the one hiding the flag."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-28",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

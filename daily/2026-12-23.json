@@ -1,0 +1,96 @@
+{
+  "title": "The Soggy Dock Gala Gag",
+  "intro": "Someone has swapped the marina's prize ribbon for a rubber duck and sent the houseboat gala's judges into a tizzy.",
+  "axes": [
+    {
+      "key": "wear",
+      "label": "Clothing"
+    },
+    {
+      "key": "hands",
+      "label": "Hands"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Jonah",
+      "emoji": "🧔",
+      "line": "The galley smelled amazing, so I wandered in for a taste.",
+      "wear": "blue striped apron",
+      "hands": "bare and clean",
+      "spot": "galley"
+    },
+    {
+      "name": "Poppy",
+      "emoji": "👩‍🦰",
+      "line": "I only came by to drop off the lemonade. Ask anyone!",
+      "wear": "blue striped apron",
+      "hands": "sticky with syrup",
+      "spot": "galley"
+    },
+    {
+      "name": "Marlo",
+      "emoji": "🧑‍✈️",
+      "line": "I was up on the top deck, checking the ropes. Very busy.",
+      "wear": "yellow sou'wester",
+      "hands": "paint on fingers",
+      "spot": "top deck"
+    },
+    {
+      "name": "Tilly",
+      "emoji": "👧",
+      "line": "I was feeding the ducks off the pier. The ducks are my alibi.",
+      "wear": "red rain boots",
+      "hands": "paint on fingers",
+      "spot": "pier"
+    },
+    {
+      "name": "Ned",
+      "emoji": "🧑",
+      "line": "Didn't leave the bench by the fuel dock all afternoon.",
+      "wear": "red rain boots",
+      "hands": "bare and clean",
+      "spot": "fuel dock"
+    }
+  ],
+  "culprit": 2,
+  "clues": [
+    {
+      "place": "Bait Bucket Corner",
+      "axis": "hands",
+      "value": "bare and clean",
+      "not": true,
+      "text": "A clean, bare hand print sits on the rope coil. The culprit is not bare and clean, so anyone with spotless hands is cleared of this."
+    },
+    {
+      "place": "Dock Locker Room",
+      "axis": "wear",
+      "value": "red rain boots",
+      "not": true,
+      "text": "A pair of red rain boots was found by the washroom, dry and spotless. The culprit is not the one in red rain boots, so those are ruled out."
+    },
+    {
+      "place": "Fuel Dock Logbook",
+      "axis": "spot",
+      "value": "fuel dock",
+      "not": true,
+      "text": "A logbook entry shows the dock hand was not at the fuel dock at the time. The culprit is not last seen at the fuel dock, so that spot is ruled out."
+    },
+    {
+      "place": "Paint Tray Stall",
+      "axis": "hands",
+      "value": "paint on fingers",
+      "text": "A small smear of paint was left on the spigot. The culprit has paint on fingers, which points to a hand that has been busy with brushes."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-23",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

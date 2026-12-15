@@ -1,0 +1,96 @@
+{
+  "title": "The Shushed Storytime Switch",
+  "intro": "During the big reading event at the city library, someone swapped every label on the book carts, and the whole Storytime was thrown into chaos.",
+  "axes": [
+    {
+      "key": "sound",
+      "label": "Sound"
+    },
+    {
+      "key": "sip",
+      "label": "Eating or drinking"
+    },
+    {
+      "key": "leftover",
+      "label": "Left behind"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Ozzie",
+      "emoji": "🧒",
+      "line": "Labels? I just like reading the spines.",
+      "sound": "squeaky sneakers",
+      "sip": "orange juice",
+      "leftover": "sticky note"
+    },
+    {
+      "name": "Theo",
+      "emoji": "🧑‍🦱",
+      "line": "Sticky fingers? Who, me? Never.",
+      "sound": "jingling keys",
+      "sip": "hot cocoa",
+      "leftover": "library card"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👧",
+      "line": "I was whispering the whole time, honestly.",
+      "sound": "squeaky sneakers",
+      "sip": "iced tea",
+      "leftover": "sticky note"
+    },
+    {
+      "name": "Rosa",
+      "emoji": "👩",
+      "line": "I was busy with the snack table, that's all.",
+      "sound": "jingling keys",
+      "sip": "orange juice",
+      "leftover": "sticky note"
+    },
+    {
+      "name": "Marcus",
+      "emoji": "🧑",
+      "line": "I was only in the picture book corner, I swear.",
+      "sound": "jingling keys",
+      "sip": "iced tea",
+      "leftover": "library card"
+    }
+  ],
+  "culprit": 0,
+  "clues": [
+    {
+      "place": "Reading Corner",
+      "axis": "sound",
+      "value": "jingling keys",
+      "not": true,
+      "text": "A witness heard the swapper's keys stay silent the whole time, so the jingling keys are ruled out. The culprit is not the one who jingled."
+    },
+    {
+      "place": "Window Snack Table",
+      "axis": "sip",
+      "value": "orange juice",
+      "text": "A sticky orange juice ring sits on the table near the carts, so the culprit is the one who was drinking orange juice."
+    },
+    {
+      "place": "Lost and Found Basket",
+      "axis": "leftover",
+      "value": "library card",
+      "not": true,
+      "text": "A library card was dropped by the carts, but its owner was seen at the desk all morning, so the culprit is not the library card owner."
+    },
+    {
+      "place": "Refreshments Corner",
+      "axis": "sip",
+      "value": "hot cocoa",
+      "not": true,
+      "text": "The hot cocoa mug here is spotless and still warm from another guest, so the culprit is not the hot cocoa drinker."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-21",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}

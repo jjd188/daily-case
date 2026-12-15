@@ -1,0 +1,95 @@
+{
+  "title": "The Fake Blue Ribbon",
+  "intro": "At the neighborhood block party, the prize-winning blue ribbon for the best lemon cake has been swapped for a cheap plastic copy.",
+  "axes": [
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "hat",
+      "label": "Hat"
+    },
+    {
+      "key": "smell",
+      "label": "Smell"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Rufus",
+      "emoji": "🧑",
+      "line": "Me? I was just sitting by the bouncy castle.",
+      "accessory": "gold bracelet",
+      "hat": "flower crown",
+      "smell": "sunscreen"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👧",
+      "line": "I was judging the bake-off, obviously. Ask anyone.",
+      "accessory": "clip-on sunglasses",
+      "hat": "flower crown",
+      "smell": "lemon zest"
+    },
+    {
+      "name": "Otis",
+      "emoji": "👴",
+      "line": "My knees were busy all afternoon, not my hands.",
+      "accessory": "pocket watch",
+      "hat": "flat cap",
+      "smell": "pipe tobacco"
+    },
+    {
+      "name": "Marisol",
+      "emoji": "👩",
+      "line": "I only came for the lemonade, I swear on my sun hat.",
+      "accessory": "gold bracelet",
+      "hat": "sun hat",
+      "smell": "sunscreen"
+    },
+    {
+      "name": "Wendy",
+      "emoji": "👩‍🦳",
+      "line": "I've judged this cake contest for twenty years. Twenty!",
+      "accessory": "pocket watch",
+      "hat": "sun hat",
+      "smell": "lemon zest"
+    }
+  ],
+  "culprit": 0,
+  "clues": [
+    {
+      "place": "Under the picnic bench",
+      "axis": "hat",
+      "value": "sun hat",
+      "not": true,
+      "text": "A dropped sun hat lay under the bench, but its wearer was seen at the lemonade stand the whole time, so the hat is not the culprit's."
+    },
+    {
+      "place": "Empty cake tray",
+      "axis": "smell",
+      "value": "sunscreen",
+      "text": "A faint trace of sunscreen lingered on the empty cake tray, a bright, oily scent that hung in the air near the judging table."
+    },
+    {
+      "place": "Judging table, cake tent",
+      "axis": "accessory",
+      "value": "gold bracelet",
+      "text": "A stray gold bracelet clasp was found snagged on the judging table cloth, right beside where the ribbon had been pinned."
+    },
+    {
+      "place": "Ribbon box, lid open",
+      "axis": "smell",
+      "value": "lemon zest",
+      "not": true,
+      "text": "The ribbon box smelled of fresh lemon zest, but that scent came from the cakes themselves, so the zest is not the culprit's trail."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-24",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

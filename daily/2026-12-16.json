@@ -1,0 +1,96 @@
+{
+  "title": "The Leaked Popcorn Plan",
+  "intro": "Someone has leaked the secret popcorn-flavour recipe from the rooftop movie night, and the stolen notes are nowhere to be found.",
+  "axes": [
+    {
+      "key": "sip",
+      "label": "Eating or drinking"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "sound",
+      "label": "Sound"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Otto",
+      "emoji": "🧔",
+      "line": "Popcorn? I'm strictly a pretzel man.",
+      "sip": "cola",
+      "carry": "tote bag",
+      "sound": "jingly keys"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👧",
+      "line": "Recipe? I was busy untangling the blanket.",
+      "sip": "lemonade",
+      "carry": "clipboard",
+      "sound": "jingly keys"
+    },
+    {
+      "name": "Rafi",
+      "emoji": "🧑",
+      "line": "I was on the ladder the whole time, ask anyone.",
+      "sip": "hot cocoa",
+      "carry": "clipboard",
+      "sound": "squeaky sneakers"
+    },
+    {
+      "name": "Mabel",
+      "emoji": "👩",
+      "line": "I only came up for the film, honestly.",
+      "sip": "lemonade",
+      "carry": "tote bag",
+      "sound": "squeaky sneakers"
+    },
+    {
+      "name": "Ivy",
+      "emoji": "👱",
+      "line": "I don't even like popcorn. Wrong crowd.",
+      "sip": "cola",
+      "carry": "camera bag",
+      "sound": "squeaky sneakers"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Under the picnic blanket",
+      "axis": "sound",
+      "value": "jingly keys",
+      "text": "Faint jingly keys were heard by the blanket, clinking with every step. The thief's keys gave them away as they crept toward the notes."
+    },
+    {
+      "place": "Fire escape",
+      "axis": "sound",
+      "value": "squeaky sneakers",
+      "not": true,
+      "text": "Squeaky sneakers left no trace here, and the rail was quiet all evening. Squeaky sneakers are ruled out, so the thief moved more quietly than that."
+    },
+    {
+      "place": "Rooftop snack table",
+      "axis": "sip",
+      "value": "cola",
+      "not": true,
+      "text": "A cola can sits beside the popcorn bowls, ringed with sticky fingerprints. Whoever drank it was not the one who took the notes, so cola is ruled out."
+    },
+    {
+      "place": "Stairwell landing",
+      "axis": "carry",
+      "value": "camera bag",
+      "not": true,
+      "text": "A dropped camera bag lies on the step, still zipped shut. Its owner was nowhere near the recipe, so the camera bag is ruled out."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-16",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}
