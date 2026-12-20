@@ -1,0 +1,96 @@
+{
+  "title": "The Fake Golden Spatula",
+  "intro": "At the Rusty Spoon diner, the town's prize golden spatula has been swapped for a plastic copy just before the Flapjack Festival judging.",
+  "axes": [
+    {
+      "key": "wear",
+      "label": "Clothing"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Juniper",
+      "emoji": "🧑",
+      "line": "I'm just here to eat my weight in fries. Very relaxing.",
+      "wear": "green overalls",
+      "carry": "handbag",
+      "spot": "counter"
+    },
+    {
+      "name": "Maisie",
+      "emoji": "👩‍🍳",
+      "line": "I was flipping pancakes all morning. Ask the whole griddle line.",
+      "wear": "white apron",
+      "carry": "tray",
+      "spot": "kitchen"
+    },
+    {
+      "name": "Rocco",
+      "emoji": "🧑‍🦱",
+      "line": "Judging is my job, so I was hovering by the trophy shelf.",
+      "wear": "white apron",
+      "carry": "clipboard",
+      "spot": "trophy shelf"
+    },
+    {
+      "name": "Otis",
+      "emoji": "🧔",
+      "line": "I was out back, sorting the recycling. Smelly work.",
+      "wear": "green overalls",
+      "carry": "trash bag",
+      "spot": "alley"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩",
+      "line": "I only came in for a milkshake. Nothing else, honest.",
+      "wear": "red cardigan",
+      "carry": "handbag",
+      "spot": "booth"
+    }
+  ],
+  "culprit": 2,
+  "clues": [
+    {
+      "place": "Booth seventeen cushion",
+      "axis": "wear",
+      "value": "red cardigan",
+      "not": true,
+      "text": "A red cardigan hangs on the back of this seat, but its owner was in the kitchen the whole time, so the culprit is not the red cardigan wearer."
+    },
+    {
+      "place": "Waitress's notepad",
+      "axis": "spot",
+      "value": "counter",
+      "not": true,
+      "text": "A note says a customer was spotted at the counter just before the swap, but the culprit is not the one last seen at the counter."
+    },
+    {
+      "place": "Dishwasher log",
+      "axis": "carry",
+      "value": "tray",
+      "not": true,
+      "text": "The dishwasher logbook shows the swap happened while the culprit was not carrying a tray, so the culprit is not the one with the tray."
+    },
+    {
+      "place": "Coat rack by the door",
+      "axis": "wear",
+      "value": "white apron",
+      "text": "A stray fiber was snagged here: the culprit wore a white apron that day, so look for someone in a white apron."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-22",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

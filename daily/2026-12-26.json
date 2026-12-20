@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Taco Medallion",
+  "intro": "The rally's gold-plated taco medallion, the grand prize for best street food, has disappeared from the judges' table just before the winners were announced.",
+  "axes": [
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "left",
+      "label": "Left behind"
+    },
+    {
+      "key": "sound",
+      "label": "Sound"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Otis",
+      "emoji": "🧑‍🍳",
+      "line": "Never touched that medallion. Only touched the dumplings.",
+      "accessory": "sunglasses",
+      "left": "apron",
+      "sound": "ticking timer"
+    },
+    {
+      "name": "Yuki",
+      "emoji": "👩‍🦱",
+      "line": "I only came to judge the noodles, honestly.",
+      "accessory": "red bandana",
+      "left": "clipboard",
+      "sound": "ticking timer"
+    },
+    {
+      "name": "Rosa",
+      "emoji": "👩",
+      "line": "I was frying churros the whole time. Ask the oil!",
+      "accessory": "red bandana",
+      "left": "apron",
+      "sound": "sizzling pan"
+    },
+    {
+      "name": "Priya",
+      "emoji": "🧑",
+      "line": "I was in the line for tacos. Everyone saw me.",
+      "accessory": "straw hat",
+      "left": "clipboard",
+      "sound": "honking horn"
+    },
+    {
+      "name": "Marco",
+      "emoji": "🧔",
+      "line": "Me? I was busy parking my truck. Very tricky spot.",
+      "accessory": "sunglasses",
+      "left": "truck keys",
+      "sound": "honking horn"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Food cart awning",
+      "axis": "accessory",
+      "value": "straw hat",
+      "not": true,
+      "text": "A tangle of straw fibers near the awning shows the culprit is not wearing a straw hat, so that hat-wearer is off the list."
+    },
+    {
+      "place": "Stage speaker box",
+      "axis": "sound",
+      "value": "ticking timer",
+      "text": "A faint ticking timer was caught on the recording, so the culprit is the one whose device was counting down quietly."
+    },
+    {
+      "place": "Judges' table napkin",
+      "axis": "accessory",
+      "value": "sunglasses",
+      "not": true,
+      "text": "A dropped napkin shows the culprit is not wearing sunglasses, so anyone with shades on can be cleared of the theft."
+    },
+    {
+      "place": "Grill station log",
+      "axis": "sound",
+      "value": "sizzling pan",
+      "not": true,
+      "text": "The grill log confirms the culprit is not the sizzling pan cook, since that station's pan was still hissing at the time."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-26",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

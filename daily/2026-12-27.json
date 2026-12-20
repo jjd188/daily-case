@@ -1,0 +1,96 @@
+{
+  "title": "The Stolen Schnitzel Scroll",
+  "intro": "Someone at the mountain ski lodge has leaked the secret fondue recipe, and the handwritten scroll is nowhere to be found.",
+  "axes": [
+    {
+      "key": "wear",
+      "label": "Clothing"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Greta",
+      "emoji": "👩‍🦰",
+      "line": "I was skiing the blue run all morning. Ask anyone.",
+      "wear": "red ski jacket",
+      "carry": "ski poles",
+      "spot": "slopes"
+    },
+    {
+      "name": "Mila",
+      "emoji": "👧",
+      "line": "I only came to the lodge to warm up by the fire.",
+      "wear": "red ski jacket",
+      "carry": "thermos",
+      "spot": "fireplace"
+    },
+    {
+      "name": "Otto",
+      "emoji": "🧑",
+      "line": "Scroll? I was too busy sorting the boot rack.",
+      "wear": "yellow snow pants",
+      "carry": "ski poles",
+      "spot": "boot room"
+    },
+    {
+      "name": "Hanz",
+      "emoji": "🧔",
+      "line": "Fondue is sacred. I would never touch the scroll.",
+      "wear": "green beanie",
+      "carry": "thermos",
+      "spot": "kitchen"
+    },
+    {
+      "name": "Petra",
+      "emoji": "👱‍♀️",
+      "line": "The kitchen door was open, but I was just passing by.",
+      "wear": "green beanie",
+      "carry": "notebook",
+      "spot": "kitchen"
+    }
+  ],
+  "culprit": 4,
+  "clues": [
+    {
+      "place": "Lodge guest register",
+      "axis": "spot",
+      "value": "fireplace",
+      "not": true,
+      "text": "The register shows the culprit was not last seen by the fireplace. Warm cocoa stains there are from a different guest entirely."
+    },
+    {
+      "place": "Ski rental counter",
+      "axis": "carry",
+      "value": "thermos",
+      "not": true,
+      "text": "The attendant confirms the culprit was not carrying a thermos when they left the lodge. Their hands were free, so the flask on the bench belongs to someone else."
+    },
+    {
+      "place": "Slope-side chairlift log",
+      "axis": "spot",
+      "value": "slopes",
+      "not": true,
+      "text": "The lift operator's logbook shows the culprit was not last seen on the slopes. They were never recorded riding up the mountain that afternoon."
+    },
+    {
+      "place": "Coat rack by the door",
+      "axis": "wear",
+      "value": "green beanie",
+      "text": "A tuft of wool snagged on the hook shows the culprit was wearing a green beanie that day. Look for the one with that color on their head."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-27",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

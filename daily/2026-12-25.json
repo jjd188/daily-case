@@ -1,0 +1,96 @@
+{
+  "title": "The Mixed-Up Mic Stand",
+  "intro": "Opening night at the Riverside Community Theater is ruined when the stage lights go dark and the lead's props vanish mid-scene.",
+  "axes": [
+    {
+      "key": "arrive",
+      "label": "Arrived"
+    },
+    {
+      "key": "sip",
+      "label": "Drinking"
+    },
+    {
+      "key": "wear",
+      "label": "Clothing"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Nell",
+      "emoji": "👱‍♀️",
+      "line": "I only came to see my cousin in the second act.",
+      "arrive": "before the doors opened",
+      "sip": "lemonade",
+      "wear": "red scarf"
+    },
+    {
+      "name": "Tobias",
+      "emoji": "🧔",
+      "line": "Stage crew doesn't get thanked enough, that's all I'll say.",
+      "arrive": "during intermission",
+      "sip": "coffee",
+      "wear": "black turtleneck"
+    },
+    {
+      "name": "Gus",
+      "emoji": "🧑",
+      "line": "A prank? Me? I'd never ruin a perfectly good show.",
+      "arrive": "during intermission",
+      "sip": "sparkling water",
+      "wear": "green cardigan"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩‍🦱",
+      "line": "I was in the costume room, surrounded by feathers.",
+      "arrive": "before the doors opened",
+      "sip": "coffee",
+      "wear": "green cardigan"
+    },
+    {
+      "name": "Marisol",
+      "emoji": "👩",
+      "line": "I came in early to rehearse my lines, honestly.",
+      "arrive": "before the doors opened",
+      "sip": "lemonade",
+      "wear": "black turtleneck"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Costume rack",
+      "axis": "wear",
+      "value": "black turtleneck",
+      "text": "A witness recalls the culprit wearing a black turtleneck that night, sleek and dark, perfect for slipping unseen past the wings."
+    },
+    {
+      "place": "Concession stand",
+      "axis": "sip",
+      "value": "lemonade",
+      "not": true,
+      "text": "The snack counter's cup log confirms the culprit was not drinking lemonade all evening; whoever was sipping it, it wasn't them."
+    },
+    {
+      "place": "Box office window",
+      "axis": "arrive",
+      "value": "before the doors opened",
+      "not": true,
+      "text": "Ticket records show the culprit did not arrive before the doors opened; they came in late, after the lobby was already buzzing."
+    },
+    {
+      "place": "Coat check hook",
+      "axis": "wear",
+      "value": "red scarf",
+      "not": true,
+      "text": "A red scarf hangs on its hook untouched, and the coat check attendant swears the culprit never wore one, so the red scarf is ruled out."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-25",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}
