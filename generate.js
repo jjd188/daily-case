@@ -98,7 +98,7 @@ Axis "key" is 2-12 lowercase letters. "culprit" is the index (0-4) of the culpri
 Example of the style (do not reuse its theme or traits):
 ${EXAMPLE_WORLD}`;
 
-const CLUE_SYSTEM = `You write the evidence for a small whodunit in a casual mobile game. You are given the scene and a list of facts about the culprit. Write one clue for each fact: a short place or witness where it is found ("place", under 24 characters), and one or two sentences of evidence ("text", under 170 characters).
+const CLUE_SYSTEM = `You write the evidence for a small whodunit in a casual mobile game. You are given the scene and a list of facts about the culprit. Write one clue for each fact: a short place or witness where it is found ("place", two or three words, 24 characters at most), and one or two sentences of evidence ("text", 170 characters at most).
 
 Rules:
   - Each text must state the fact plainly, using the fact's own value word(s), so a player can match it to the suspects' traits. For a fact marked NOT, the text must make clear the evidence rules that value out, for example "the culprit is not X" shown by an alibi or a clean spot, without saying who is the culprit.
@@ -180,7 +180,13 @@ function clueProblems(clues, facts, world) {
   const errs = [];
   if (!Array.isArray(clues) || clues.length !== facts.length) return [`need exactly ${facts.length} clues`];
   clues.forEach((cl, i) => {
-    const text = String(cl && cl.text || "").toLowerCase();
+    // Length checks here, numbered from 1 and quoting the count, so the retry message points the
+    // model at the clue it actually has to shorten.
+    const place = String(cl && cl.place || "").trim();
+    if (!place || place.length > 24) errs.push(`clue ${i + 1} place "${place}" is ${place.length} characters; make it 24 or fewer (two or three words)`);
+    const raw = String(cl && cl.text || "").trim();
+    if (!raw || raw.length > 170) errs.push(`clue ${i + 1} text is ${raw.length} characters; make it 170 or fewer`);
+    const text = raw.toLowerCase();
     const words = facts[i].value.toLowerCase().match(/[a-z0-9]{4,}/g) || [facts[i].value.toLowerCase()];
     if (!words.some((w) => text.includes(w.slice(0, 4)))) errs.push(`clue ${i + 1} text never mentions "${facts[i].value}"`);
   });
@@ -251,7 +257,8 @@ async function makeCase(date, key) {
       problems = clueProblems(clues, facts, world);
       if (!problems.length) {
         const c = assemble(world, facts, clues);
-        problems = validateCase(c).concat(gentle(c));
+        // rules.js numbers clues from 0; the prompt numbers them from 1, so renumber before retrying.
+        problems = validateCase(c).map((e) => e.replace(/^clue (\d+)/, (_, n) => "clue " + (Number(n) + 1))).concat(gentle(c));
         if (!problems.length) return { c: shuffled(c), attempt, tokens };
       }
     } catch (e) { problems = ["reply was not valid JSON: " + e.message]; }
