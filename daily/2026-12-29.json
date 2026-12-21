@@ -1,0 +1,94 @@
+{
+  "title": "The Leaked Seed Swap",
+  "intro": "Someone has leaked the secret tomato-seed swap plan from the community garden's shed before the big summer fair.",
+  "axes": [
+    {
+      "key": "smell",
+      "label": "Smell"
+    },
+    {
+      "key": "hands",
+      "label": "Hands"
+    },
+    {
+      "key": "spot",
+      "label": "Left behind"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "👩",
+      "line": "Compost duty all morning. Nothing interesting happened.",
+      "smell": "rotting compost",
+      "hands": "soil-stained gloves",
+      "spot": "torn seed packet"
+    },
+    {
+      "name": "Otis",
+      "emoji": "🧔",
+      "line": "I was napping under the big sunflower. Very peaceful.",
+      "smell": "fresh basil",
+      "hands": "bare green fingers",
+      "spot": "torn seed packet"
+    },
+    {
+      "name": "Marisol",
+      "emoji": "👩‍🌾",
+      "line": "I only came to water the beans. Ask the hose.",
+      "smell": "fresh basil",
+      "hands": "soil-stained gloves",
+      "spot": "muddy boot prints"
+    },
+    {
+      "name": "Bramble",
+      "emoji": "🧑‍🦱",
+      "line": "I was at the shed, but only to find my trowel!",
+      "smell": "rotting compost",
+      "hands": "bare green fingers",
+      "spot": "muddy boot prints"
+    },
+    {
+      "name": "Juno",
+      "emoji": "🧑",
+      "line": "Honestly? I was reading in the gazebo, all afternoon.",
+      "smell": "sweet lavender",
+      "hands": "clean and dry",
+      "spot": "orange peel"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Potting bench",
+      "axis": "smell",
+      "value": "fresh basil",
+      "text": "A sharp scent of fresh basil hangs over the potting bench, so whoever leaned here smelled of it. Gardeners, take note!"
+    },
+    {
+      "place": "Shed doorstep",
+      "axis": "spot",
+      "value": "torn seed packet",
+      "text": "A torn seed packet lies on the shed doorstep, its edge ripped in a hurry. Someone dropped it on the way out."
+    },
+    {
+      "place": "Compost heap",
+      "axis": "spot",
+      "value": "orange peel",
+      "not": true,
+      "text": "Only a few orange peels sit on the compost heap, and they are clearly not the trail we need. The culprit did not leave any peel behind."
+    },
+    {
+      "place": "Watering can rack",
+      "axis": "hands",
+      "value": "bare green fingers",
+      "text": "Smudges of bare green fingers stain the handle of the watering can, as if someone grabbed it without gloves and came away stained."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-29",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

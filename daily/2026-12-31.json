@@ -1,0 +1,95 @@
+{
+  "title": "The Fake Golden Tongs",
+  "intro": "The grand prize at the food truck rally, a gleaming golden tongs, has been swapped for a plastic copy just before the judges arrive.",
+  "axes": [
+    {
+      "key": "hands",
+      "label": "Hands"
+    },
+    {
+      "key": "travel",
+      "label": "How they travel"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "👧",
+      "line": "I was judging the chili cook-off all afternoon.",
+      "hands": "sauce stains",
+      "travel": "scooter",
+      "spot": "chili tent"
+    },
+    {
+      "name": "Otto",
+      "emoji": "🧔",
+      "line": "I only came for the lemonade, honest.",
+      "hands": "oven gloves",
+      "travel": "bicycle",
+      "spot": "lemonade stand"
+    },
+    {
+      "name": "Mira",
+      "emoji": "👩‍🍳",
+      "line": "My hands are spotless, see? Spotless!",
+      "hands": "sauce stains",
+      "travel": "bicycle",
+      "spot": "noodle truck"
+    },
+    {
+      "name": "Suki",
+      "emoji": "🧑‍🦰",
+      "line": "I was napping in the van. Ask the van.",
+      "hands": "bare hands",
+      "travel": "on foot",
+      "spot": "chili tent"
+    },
+    {
+      "name": "Rafe",
+      "emoji": "🧑‍🦱",
+      "line": "Ask anyone, I was by the dumpling line.",
+      "hands": "oven gloves",
+      "travel": "on foot",
+      "spot": "dumpling line"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Bike rack outside",
+      "axis": "travel",
+      "value": "bicycle",
+      "text": "Muddy tire tracks and a dropped bell ring show the thief arrived by bicycle and left the same way."
+    },
+    {
+      "place": "Rack by the rally gate",
+      "axis": "hands",
+      "value": "bare hands",
+      "not": true,
+      "text": "Fresh bare-hand fingerprints are all over the display case, so the thief's hands were not wrapped in oven gloves."
+    },
+    {
+      "place": "Tongs display table",
+      "axis": "hands",
+      "value": "oven gloves",
+      "text": "A smudge of red sauce on the velvet cloth shows the thief wore oven gloves, not bare hands, when lifting the prize."
+    },
+    {
+      "place": "Noodle truck window",
+      "axis": "spot",
+      "value": "noodle truck",
+      "not": true,
+      "text": "The noodle truck's cook swears they never left the serving window all evening, so the thief was not last seen there."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-31",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

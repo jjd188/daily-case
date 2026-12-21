@@ -1,0 +1,96 @@
+{
+  "title": "The Vanished Gear Key",
+  "intro": "The toy workshop's prized golden gear key, which winds the great music-box carousel, has disappeared from the locked tool cabinet overnight.",
+  "axes": [
+    {
+      "key": "foot",
+      "label": "Footwear"
+    },
+    {
+      "key": "travel",
+      "label": "How they travel"
+    },
+    {
+      "key": "sound",
+      "label": "Sound"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Tobin",
+      "emoji": "🧑",
+      "line": "I was in the glue room. The fumes make me sleepy, honest.",
+      "foot": "squeaky sneakers",
+      "travel": "scooter",
+      "sound": "whistling"
+    },
+    {
+      "name": "Otto",
+      "emoji": "🧔",
+      "line": "I was painting dragons until the lights went out. Ask the dragons.",
+      "foot": "rubber boots",
+      "travel": "on foot",
+      "sound": "whistling"
+    },
+    {
+      "name": "Marta",
+      "emoji": "👩‍🔧",
+      "line": "I only fix wheels. Gears are someone else's department.",
+      "foot": "rubber boots",
+      "travel": "bicycle",
+      "sound": "humming"
+    },
+    {
+      "name": "Ruth",
+      "emoji": "👵",
+      "line": "Forty years in this workshop and nobody has ever trusted me with the keys.",
+      "foot": "slippers",
+      "travel": "bicycle",
+      "sound": "silent"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👧",
+      "line": "I walked straight home. Nobody walks with me, though.",
+      "foot": "squeaky sneakers",
+      "travel": "on foot",
+      "sound": "humming"
+    }
+  ],
+  "culprit": 1,
+  "clues": [
+    {
+      "place": "Cold tile by the cabinet",
+      "axis": "foot",
+      "value": "slippers",
+      "not": true,
+      "text": "Nobody wearing slippers could have crossed this icy tile without leaving frost tracks, so slippers are clearly ruled out."
+    },
+    {
+      "place": "Muddy workshop doorstep",
+      "axis": "foot",
+      "value": "rubber boots",
+      "text": "Fresh, damp prints of rubber boots were pressed into the mud by the cabinet, each sole still wet and gritty from the courtyard."
+    },
+    {
+      "place": "Bike rack at dawn",
+      "axis": "travel",
+      "value": "bicycle",
+      "not": true,
+      "text": "The bicycle rack stood untouched and dry, its chain still locked, so no bicycle was ridden to the workshop last night."
+    },
+    {
+      "place": "Squeak-free hallway",
+      "axis": "foot",
+      "value": "squeaky sneakers",
+      "not": true,
+      "text": "The hallway floor stayed silent all night, so the squeaky sneakers were not the ones that crept past the cabinet."
+    }
+  ],
+  "meta": {
+    "date": "2027-01-01",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

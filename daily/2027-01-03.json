@@ -1,0 +1,96 @@
+{
+  "title": "The Fake Golden Mic",
+  "intro": "Five performers were backstage when the golden trophy for Best Act was swapped for a painted fake, and the real one is nowhere to be found.",
+  "axes": [
+    {
+      "key": "footwear",
+      "label": "Footwear"
+    },
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "👩‍🎤",
+      "line": "I was tuning my guitar the whole time. Ask anyone who heard it.",
+      "footwear": "red sneakers",
+      "accessory": "guitar case",
+      "spot": "music room"
+    },
+    {
+      "name": "Ruby",
+      "emoji": "🧑",
+      "line": "Honestly, I only came for the snacks table.",
+      "footwear": "white sandals",
+      "accessory": "tote bag",
+      "spot": "snack table"
+    },
+    {
+      "name": "Marcus",
+      "emoji": "🧑‍🎤",
+      "line": "Sure, I was near the trophy table. Near it, not at it.",
+      "footwear": "black boots",
+      "accessory": "guitar case",
+      "spot": "stage wings"
+    },
+    {
+      "name": "Tomas",
+      "emoji": "🧑‍🎓",
+      "line": "Backstage? Me? I was busy with my juggling pins.",
+      "footwear": "black boots",
+      "accessory": "juggling pins",
+      "spot": "stage wings"
+    },
+    {
+      "name": "Lena",
+      "emoji": "👩‍🎓",
+      "line": "I came in early to stretch. Alone, sadly.",
+      "footwear": "red sneakers",
+      "accessory": "tote bag",
+      "spot": "gym"
+    }
+  ],
+  "culprit": 3,
+  "clues": [
+    {
+      "place": "Gym corner mirror",
+      "axis": "spot",
+      "value": "gym",
+      "not": true,
+      "text": "A security guard swears the person he saw last near the gym was not in that corner at the time of the swap. The gym is ruled out."
+    },
+    {
+      "place": "Stage left prop rack",
+      "axis": "accessory",
+      "value": "guitar case",
+      "not": true,
+      "text": "A guitar case was checked and found empty, with a clean lining. Whoever owns it was not hiding the trophy inside."
+    },
+    {
+      "place": "Snack table",
+      "axis": "spot",
+      "value": "snack table",
+      "not": true,
+      "text": "Crumbs on the snack table are untouched, and the staff confirm nobody lingered there during the swap. The snack table is ruled out."
+    },
+    {
+      "place": "Dressing room hallway",
+      "axis": "footwear",
+      "value": "black boots",
+      "text": "A muddy footprint near the trophy shelf shows the thief wore black boots, with a deep heel that caught the rug fibers."
+    }
+  ],
+  "meta": {
+    "date": "2027-01-03",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

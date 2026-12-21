@@ -1,0 +1,96 @@
+{
+  "title": "The Frozen Pie-Eating Prank",
+  "intro": "Someone swapped the ski lodge's famous hot cocoa with a bucket of mud right before the big snow-day contest, and now the judges are glaring at everyone.",
+  "axes": [
+    {
+      "key": "hat",
+      "label": "Hat"
+    },
+    {
+      "key": "accessory",
+      "label": "Accessory"
+    },
+    {
+      "key": "smell",
+      "label": "Smell"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Greta",
+      "emoji": "🧑‍🦰",
+      "line": "I was busy waxing my skis, not pranking anyone. Ask the wax!",
+      "hat": "red beanie",
+      "accessory": "ski goggles",
+      "smell": "pine resin"
+    },
+    {
+      "name": "Lena",
+      "emoji": "👱‍♀️",
+      "line": "I only came to watch the contest. Well, and steal a second cookie.",
+      "hat": "wool knit cap",
+      "accessory": "ski poles",
+      "smell": "hot chocolate"
+    },
+    {
+      "name": "Marco",
+      "emoji": "🧔",
+      "line": "Cocoa is sacred. I would never touch it, unless it was a bad idea.",
+      "hat": "red beanie",
+      "accessory": "thermos",
+      "smell": "hot chocolate"
+    },
+    {
+      "name": "Priya",
+      "emoji": "👩‍🦱",
+      "line": "I was on the chairlift the whole time. Wind burned my nose, sadly.",
+      "hat": "fuzzy earmuffs",
+      "accessory": "ski goggles",
+      "smell": "peppermint"
+    },
+    {
+      "name": "Otto",
+      "emoji": "🧑",
+      "line": "Who says there was a prank? Maybe the mud just wanted a holiday.",
+      "hat": "fuzzy earmuffs",
+      "accessory": "thermos",
+      "smell": "wet wool"
+    }
+  ],
+  "culprit": 2,
+  "clues": [
+    {
+      "place": "Coat rack by the door",
+      "axis": "hat",
+      "value": "fuzzy earmuffs",
+      "not": true,
+      "text": "A dropped hat here was not the fuzzy earmuffs. Whoever wore it was never near the cocoa urn, so those earmuffs are clear of the mud mess."
+    },
+    {
+      "place": "Woodpile outside",
+      "axis": "smell",
+      "value": "pine resin",
+      "not": true,
+      "text": "A trail of pine resin on the boots near the woodpile proves the pine resin trail belongs to someone who was just outside, not the one who swapped the cocoa."
+    },
+    {
+      "place": "Lodge window ledge",
+      "axis": "hat",
+      "value": "wool knit cap",
+      "not": true,
+      "text": "Scraps of a wool knit cap were snagged here. That cap belonged to someone else entirely, so the wool knit cap is ruled out for the swap."
+    },
+    {
+      "place": "Cocoa urn counter",
+      "axis": "smell",
+      "value": "hot chocolate",
+      "text": "The air around the urn still smelled strongly of hot chocolate. Whoever swapped the drink had hot chocolate clinging to their clothes."
+    }
+  ],
+  "meta": {
+    "date": "2026-12-30",
+    "model": "claude-haiku-5-5",
+    "attempts": 1,
+    "par": 2
+  }
+}

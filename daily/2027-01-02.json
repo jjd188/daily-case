@@ -1,0 +1,96 @@
+{
+  "title": "The Leaked Funnel Cake Formula",
+  "intro": "Mrs. Hallow's prize-winning funnel cake batter recipe has vanished from the fair's judging tent, and it's showing up in rival booths by sunset.",
+  "axes": [
+    {
+      "key": "hat",
+      "label": "Hat"
+    },
+    {
+      "key": "carry",
+      "label": "Carrying"
+    },
+    {
+      "key": "spot",
+      "label": "Last seen"
+    }
+  ],
+  "suspects": [
+    {
+      "name": "Priya",
+      "emoji": "🧑‍🎤",
+      "line": "Judging is a serious business, and I was seriously judging.",
+      "hat": "blue bandana",
+      "carry": "clipboard",
+      "spot": "judging tent"
+    },
+    {
+      "name": "Gus",
+      "emoji": "🧔",
+      "line": "Tent? What tent? I was napping by the hay bales.",
+      "hat": "white chef cap",
+      "carry": "cooler",
+      "spot": "hay bales"
+    },
+    {
+      "name": "Dolly",
+      "emoji": "👩‍🌾",
+      "line": "I only came for the pig races, I swear on my cow.",
+      "hat": "straw cowboy hat",
+      "carry": "cooler",
+      "spot": "pig pen"
+    },
+    {
+      "name": "Marisol",
+      "emoji": "👩",
+      "line": "I was riding the Ferris wheel, very high up, very alone.",
+      "hat": "straw cowboy hat",
+      "carry": "clipboard",
+      "spot": "ferris wheel"
+    },
+    {
+      "name": "Rafi",
+      "emoji": "🧑‍🍳",
+      "line": "My cheese curds speak for themselves, thank you.",
+      "hat": "white chef cap",
+      "carry": "clipboard",
+      "spot": "food tent"
+    }
+  ],
+  "culprit": 4,
+  "clues": [
+    {
+      "place": "Lemonade ice chest",
+      "axis": "carry",
+      "value": "cooler",
+      "not": true,
+      "text": "The cooler here is clearly not the one that was carried off today. Its lid is still frosted and its contents are untouched."
+    },
+    {
+      "place": "Hay bale stacks",
+      "axis": "spot",
+      "value": "hay bales",
+      "not": true,
+      "text": "Nobody was seen near the hay bales at sunset. The scruffy bales stayed clean, with no footprints or fry grease on them."
+    },
+    {
+      "place": "Booth 7 coat rack",
+      "axis": "spot",
+      "value": "judging tent",
+      "not": true,
+      "text": "Witnesses saw someone leave the judging tent around sunset, but the person was not wearing the tent staff badge. The tent itself was locked up tight."
+    },
+    {
+      "place": "Lost and found bin",
+      "axis": "hat",
+      "value": "white chef cap",
+      "text": "A white chef cap was tucked in the bin, its brim still dusted with flour. Whoever wore it was baking near the funnel cake line."
+    }
+  ],
+  "meta": {
+    "date": "2027-01-02",
+    "model": "claude-haiku-5-5",
+    "attempts": 2,
+    "par": 2
+  }
+}
